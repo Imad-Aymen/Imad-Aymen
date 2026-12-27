@@ -1,82 +1,59 @@
 <div align="center">
-  <img alt="Coding Animation" width="100%" height="280" src="https://cdn.dribbble.com/users/1040798/screenshots/15685874/media/aa9588469e19517c2b94b1addd15d11d.gif" style="border-radius: 8px; object-fit: cover;">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/signature-dark.svg">
+  <img src="assets/signature-light.svg" width="100%" alt="Imad Aymen, with a branch line running through the letters: CyberLabs, Elite Code and hex-AYMEN">
+</picture>
+
+# Learn security by doing.
+
+**Full-stack developer building web platforms that teach, currently studying networking, Linux and cybersecurity.**<br>
+Interactive cyber labs, a programming memory game, a registration portal, and small browser tools.
+
+<a href="mailto:aymenkara200@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-email-dark.svg"><img src="assets/link-email-light.svg" height="36" alt="Email"></picture></a>
+<a href="https://www.linkedin.com/in/hex-aymen"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" height="36" alt="LinkedIn"></picture></a>
+
 </div>
 
-<h1 align="center">Hi 👋, I'm Imad Aymen Walid</h1>
-<p align="center">
-  <strong>Passionate Developer from Algeria 🇩🇿</strong>
-</p>
+<br>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=owlaymen&label=Profile%20views&color=0e75b6&style=flat-square" alt="owlaymen profile views" />
-</p>
+<a href="https://github.com/Imad-Aymen/labs">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cyberlabs-dark.svg">
+  <img src="assets/cyberlabs-light.svg" width="100%" alt="Wrong answers, locked hints and expired timers collapse into CyberLabs, the interactive cybersecurity lab platform">
+</picture>
+</a>
 
----
+**CyberLabs is my interactive cybersecurity lab platform, built solo under Elite Code.** TryHackMe-style rooms in Django, Tailwind and JavaScript: the virtual environment stays on the left, the numbered tasks on the right, with hints, a countdown timer, progress tracking and a leaderboard. Two intro labs so far, offensive and defensive security, in English and Arabic (RTL). Run it locally from the repo.
 
-## 💫 About Me
+[**See the code**](https://github.com/Imad-Aymen/labs)
 
-<img align="right" alt="Coding" width="320" src="https://analyticsindiamag.com/wp-content/uploads/2018/12/developer-dribbble.gif" style="margin-top: 10px;">
+<br>
 
-- 🌱 **Currently learning:** JavaScript & React
-- 💬 **Ask me about:** Problem Solving & Tailwind CSS
-- 📫 **How to reach me:** [i.aymen@Outlook.com](mailto:aymenkara200@gmail.com)
-- 🚀 **Projects & Articles:** *Currently under development—stay tuned!*
-- ⚡ **Fun fact:** I think I'm well on my way to a healthier lifestyle.
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://codingai.gamer.gd/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/memory-game-dark.svg"><img src="assets/memory-game-light.svg" width="100%" alt="Memory card game"></picture></a>
 
-<br/>
+**[Memory card game](https://codingai.gamer.gd/)**<br>
+Learn programming-language icons by matching pairs, against the clock. PHP backend, leaderboard and admin dashboard.
+</td>
+<td width="50%" valign="top">
+<a href="https://rsa-file-encryptor-decryptor.vercel.app"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/rsa-encryptor-dark.svg"><img src="assets/rsa-encryptor-light.svg" width="100%" alt="RSA file encryptor"></picture></a>
 
-## 🌐 Connect with Me
+**[RSA File Encryptor](https://rsa-file-encryptor-decryptor.vercel.app)**<br>
+Encrypt and decrypt any file with RSA PEM keys, entirely in your browser.
+</td>
+</tr>
+</table>
 
-<p align="left">
-  <a href="mailto:aymenkara200@gmsil.com" target="_blank">
-    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://linkedin.com/in/hex-aymen" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/aymenll333" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</p>
+**Built with** HTML, CSS, JavaScript, Tailwind CSS, Python, Django, PHP, PostgreSQL, SQLite and Git.
 
----
+Also built: the [CODING AI registration portal](https://github.com/Imad-Aymen/codingAi_Portfolio), a [QR code generator](https://github.com/Imad-Aymen/QR-Code-Generator), a [three-pane code editor](https://github.com/Imad-Aymen/Code-Editor-Project) and a [Unicode detector](https://github.com/Imad-Aymen/Unicode-Detector).
 
-## 🛠️ Languages and Tools
+<br>
 
-<p align="left">
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="45" height="45"/>
-  </a>  
-  <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="45" height="45"/>
-  </a>
-  <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="45" height="45"/>
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="45" height="45"/>
-  </a>
-  <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="45" height="45"/>
-  </a>
-  <a href="https://www.w3schools.com/cpp/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" alt="cplusplus" width="45" height="45"/>
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="45" height="45"/>
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="45" height="45"/>
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="45" height="45"/>
-  </a>
-</p>
-
----
-
-## 📊 GitHub Analytics
-
-<p align="left">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs?username=owlaymen&show_icons=true&locale=en&layout=compact&theme=visual_studio" alt="owlaymen's Top Langs" />
-</p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/graph-dark.svg">
+  <img src="assets/graph-light.svg" width="100%" alt="Imad Aymen written with his GitHub contribution graph">
+</picture>
